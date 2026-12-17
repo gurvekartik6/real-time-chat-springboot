@@ -1,0 +1,111 @@
+# ==========================================
+# SENSITIVE CONFIGURATION
+# ==========================================
+
+application.properties
+application-*.properties
+!application.example.properties
+
+*.pem
+*.key
+*.p12
+*.jks
+
+
+# ==========================================
+# JAVA AND MAVEN
+# ==========================================
+
+target/
+*.class
+*.jar
+*.war
+*.ear
+!**/.mvn/wrapper/maven-wrapper.jar
+
+
+# ==========================================
+# REACT AND NODE.JS
+# ==========================================
+
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+*.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# ==========================================
+# INTELLIJ IDEA
+# ==========================================
+
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+
+# ==========================================
+# VS CODE
+# ==========================================
+
+.vscode/
+.history/
+
+
+# ==========================================
+# ECLIPSE AND STS
+# ==========================================
+
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+
+logs/
+*.log
+*.tmp
+*.bak
+*.swp
+
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# ==========================================
+# TESTING AND REPORTS
+# ==========================================
+
+test-results/
+playwright-report/
+surefire-reports/
+failsafe-reports/
+
+
+# ==========================================
+# DATABASE BACKUPS
+# ==========================================
+
+backups/
+*.dump
+*.backup

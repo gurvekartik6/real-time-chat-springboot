@@ -1,0 +1,28 @@
+name: connectx
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: connectx-postgres
+
+    environment:
+      POSTGRES_DB: connectx
+      POSTGRES_USER: connectx_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD first}
+
+    ports:
+      - "127.0.0.1:5433:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    restart: unless-stopped
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U connectx_user -d connectx"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
